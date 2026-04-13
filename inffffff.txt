@@ -1,0 +1,27 @@
+DATABASE_URL="postgresql://postgres.ftzyvbapoyijkidajigi:ssVvKpMofS3RleJn@aws-1-eu-west-1.pooler.supabase.com:5432/postgres"
+NEXTAUTH_SECRET="Di3Ykdgaxp7Nq7wO34OesrOrd0Dc1HiVFMaLg237P6M="
+NEXTAUTH_URL="https://pagelock.online/"
+
+
+
+
+
+
+
+# Encryption Key (32 bytes hex)
+ENCRYPTION_KEY="ee9fc4f7d2f765d78ffd48e47fbbc8af5a7fb1d257e82e4768d40ae9be94b193"
+
+EMAIL_SERVER_HOST=smtp.gmail.com
+EMAIL_SERVER_PORT=587
+EMAIL_SERVER_USER=pagelock.online@gmail.com
+EMAIL_SERVER_PASSWORD=qioqaxrjvaljwvas
+EMAIL_FROM=pagelock.online@gmail.com
+
+
+
+
+
+PADDLE_PRO_PRICE_ID=pri_01km0yagayvb1y2zsnr94j2g14
+NEXT_PUBLIC_PADDLE_CLIENT_TOKEN=live_e073b696f133f8e57470ba3968d
+
+
